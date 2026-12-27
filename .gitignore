@@ -1,0 +1,87 @@
+# ============================================================
+# ResearchQA — Git Ignore Rules
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+backend/.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment Variables & Secrets (Keep .env.example templates tracked)
+.env
+**/.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# SQLite Databases, Local Data, Raw QASPER & FAISS Indices
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+data/
+backend/data/raw/*
+!backend/data/raw/.gitkeep
+backend/data/faiss_indices/*
+!backend/data/faiss_indices/.gitkeep
+backend/data/faiss_indices_alt/*
+!backend/data/faiss_indices_alt/.gitkeep
+backend/data/processed/*
+!backend/data/processed/.gitkeep
+
+# Server Logs & Launcher Runtime Files
+*.log
+*.pid
+.runtime/
+logs/
+backend/logs/
+
+# Node & Frontend Build Artifacts
+node_modules/
+frontend/dist/
+frontend/.next/
+frontend/.vite/
+.vite/
+frontend/coverage/
+.npm
+*.tsbuildinfo
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background-color: #F4F3ED;
+    color: #283B35;
+  }
+
+  h1, h2 {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+  }
+}
